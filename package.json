@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "IItaly — прокси для ИИ-чата, приём заказов, лидов и аналитика",
   "main": "server.js",
-  "engines": { "node": ">=18" },
+  "engines": { "node": "22.x" },
   "scripts": {
     "start": "node server.js",
     "smoke": "node smoke-test.js",
@@ -11,5 +11,5 @@
     "tg:status": "node scripts/tg-setup.js --check",
     "tg:remove": "node scripts/tg-setup.js --delete"
   },
-  "dependencies": { "express": "^4.19.0", "nodemailer": "^6.9.14" }
+  "dependencies": { "express": "^4.19.0", "nodemailer": "^10.6.3" }
 }
